@@ -12,14 +12,14 @@ Designed for `pi` users who hosts local models on Mac.
 ## Install
 
 ```sh
-brew tap tevino/night-shift https://github.com/tevino/night-shift.git
-brew install tevino/night-shift/night-shift
+brew install tevino/tap/night-shift
 ```
 
-Then install the background server:
+The background server starts automatically (managed by `brew services`).
+After upgrading, restart it so it runs the new binary:
 
 ```sh
-ns server install
+brew services restart night-shift
 ```
 
 ## Typical workflow
